@@ -1,0 +1,8 @@
+pydantic
+ipykernel
+langchain
+langgraph
+langchain-core
+langchain-community
+dotenv
+langchain-groq
