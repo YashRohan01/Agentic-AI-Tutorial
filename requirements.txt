@@ -6,3 +6,6 @@ langchain-core
 langchain-community
 dotenv
 langchain-groq
+arxiv<4.0.0
+wikipedia
+certifi
